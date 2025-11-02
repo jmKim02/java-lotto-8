@@ -1,9 +1,6 @@
 package lotto;
 
-import java.util.Collections;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Set;
+import java.util.*;
 
 public class Lotto {
     private static final int LOTTO_NUMBER_COUNT = 6;
@@ -66,7 +63,7 @@ public class Lotto {
     }
 
     public List<Integer> getSortedNumbers() {
-        List<Integer> sorted = List.copyOf(numbers);
+        List<Integer> sorted = new ArrayList<>(numbers);
         Collections.sort(sorted);
         return sorted;
     }
